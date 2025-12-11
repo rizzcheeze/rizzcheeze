@@ -35,11 +35,11 @@ I am actively learning and applying the following technologies:
 <br>
 
 ---
+![bocchi-hitori](https://github.com/user-attachments/assets/c9919c46-030c-4fcf-8852-5d2af01fdb13)
 
-## 📬 Let's Connect
+📬 **Let's Connect**
 
 I'm seeking internships and opportunities to apply my cloud skills. Feel free to reach out!
-
 <p align="center">
   <a href="202412254@gordoncolllege.edu.ph">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
